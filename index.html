@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sky Courier: Ring Run</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0e2233; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas {
+    width: min(96vw, 960px);
+    height: auto;
+    aspect-ratio: 960 / 540;
+    border-radius: 10px;
+    box-shadow: 0 12px 44px rgba(0,0,0,.45);
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="960" height="540"></canvas>
+<script type="module" src="dist/program/v1/main.js"></script>
+</body>
+</html>
